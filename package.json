@@ -1,0 +1,36 @@
+{
+  "name": "@tyler.given/best-practices-rubber-duck",
+  "version": "0.1.0",
+  "description": "Socratic rubber-duck review agent powered by @tyler.given/best-practices-content",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "README.md",
+    "bin/",
+    "content/",
+    ".github/instructions/"
+  ],
+  "bin": {
+    "best-practices-rubber-duck": "./bin/setup.js"
+  },
+  "scripts": {
+    "setup": "node ./bin/setup.js",
+    "postinstall": "node ./bin/setup.js",
+    "test": "node --test tests/index.test.js"
+  },
+  "publishConfig": { "access": "public" },
+  "peerDependencies": {
+    "@tyler.given/best-practices-content": "*"
+  },
+  "optionalPeerDependencies": {
+    "@tyler.given/best-practices-code-review": "*"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.0.0",
+    "@commitlint/config-conventional": "^19.0.0"
+  },
+  "keywords": ["best-practices", "rubber-duck", "code-review", "ai-agent", "copilot", "skill"],
+  "license": "MIT"
+}
